@@ -51,7 +51,9 @@ sudo dnf install git gn ninja-build clang lld libev-devel gtk3-devel sqlite-deve
 
 1、源码下载
 ```
-git clone https://gitee.com/openeuler/liteview.git
+git clone git@github.com:friddle/liteview.git
+cd liteview
+git checkout mac_build
 ```
 
 2、进入源码目录，并执行如下命令进行构建
